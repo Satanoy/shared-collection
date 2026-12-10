@@ -1,0 +1,17 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+   <!-- Spinning Wheels-->
+     <Text>
+      <GUID>1416000047</GUID>
+      <Text>Spinning Wheels</Text>
+     </Text>
+    <Text>
+      <GUID>1416000558</GUID>
+      <Text>A traditional spinning device used to twist raw fibres into thread.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000553</GUID>
+      <Text>Spinning Wheels Factory</Text>
+    </Text>
+  </ModOp>
+</ModOps>

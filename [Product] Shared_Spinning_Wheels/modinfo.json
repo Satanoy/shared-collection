@@ -1,0 +1,48 @@
+{
+  "Version": "1.0",
+  "ModID": "Spinning_Wheels",
+  "ModDependencies": [
+    ],
+
+  "Category": {
+    "English": "Product",
+    "Chinese": "Product",
+    "French": "Product",
+    "German": "Product",
+    "Italian": "Product",
+    "Japanese": "Product",
+    "Korean": "Product",
+    "Polish": "Product",
+    "Russian": "Product",
+    "Spanish": "Product",
+    "Taiwanese": "Product"
+  },
+  "ModName": {
+    "English": "Spinning_Wheels",
+    "Chinese": "Spinning_Wheels",
+    "French": "Spinning_Wheels",
+    "German": "Spinning_Wheels",
+    "Italian": "Spinning_Wheels",
+    "Japanese": "Spinning_Wheels",
+    "Korean": "Spinning_Wheels",
+    "Polish": "Spinning_Wheels",
+    "Russian": "Spinning_Wheels",
+    "Spanish": "Spinning_Wheels",
+    "Taiwanese": "Spinning_Wheels"
+  },
+  "CreatorName": "Vaeloridas,Satanoy",
+  
+  "Description": {
+    "English": "Shared Product Spinning Wheels",
+    "Chinese": "Shared Product Spinning Wheels",
+    "French": "Shared Product Spinning Wheels",
+    "German": "Shared Product Spinning Wheels",
+    "Italian": "Shared Product Spinning Wheels",
+    "Japanese": "Shared Product Spinning Wheels",
+    "Korean": "Shared Product Spinning Wheels",
+    "Polish": "Shared Product Spinning Wheels",
+    "Russian": "Shared Product Spinning Wheels",
+    "Spanish": "Shared Product Spinning Wheels",
+    "Taiwanese": "Shared Product Spinning Wheels"
+  }
+}

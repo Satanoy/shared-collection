@@ -1,0 +1,17 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+   <!-- Spinning Wheels-->
+     <Text>
+      <GUID>1416000047</GUID>
+      <Text>Rueca</Text>
+     </Text>
+    <Text>
+      <GUID>1416000558</GUID>
+      <Text>Un dispositivo de hilado tradicional utilizado para retorcer fibras crudas y convertirlas en hilo.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000553</GUID>
+      <Text>Fábrica de ruecas</Text>
+    </Text>
+  </ModOp>
+</ModOps>
