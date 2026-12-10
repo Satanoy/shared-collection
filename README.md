@@ -25,6 +25,8 @@ For public use.
 
 -Salmon <img width="20" height="20" alt="salmon" src="https://github.com/user-attachments/assets/576be794-8807-4c9c-b425-aa8ab5e0f9d4" />
 
+-Spinning Wheels <img width="20" height="20" alt="Spinning Wheels" src="https://github.com/user-attachments/assets/599cdd46-2cae-4ce9-b28c-f9b86dc0b2f6" />
+
 -Tungsten Ore <img width="20" height="20" alt="tungsten" src="https://github.com/user-attachments/assets/e00b2e9a-81e4-43d3-8564-33e384fb783a" />
 
 -Viscose <img width="20" height="20" alt="viscose" src="https://github.com/user-attachments/assets/153d0f96-a7c6-43dd-8eac-7058fdb2aaf2" />
