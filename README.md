@@ -9,6 +9,8 @@ For public use.
 
 -Glycerine <img width="20" height="20" alt="glycerin" src="https://github.com/user-attachments/assets/bb167584-39cc-48f9-a882-6a5348bbbd76" />
 
+-Leather Gloves <img width="20" height="20" alt="Leather_Gloves" src="https://github.com/user-attachments/assets/46d187c0-c424-480c-b1d1-dc1b4ce69c68" />
+
 -Mango <img width="20" height="20" alt="mango" src="https://github.com/user-attachments/assets/686335ab-a4c0-4b43-9f5c-d00b66124ede" />
 
 -Olive Soap (icon by jacob) <img width="20" height="20" alt="olive soap" src="https://github.com/user-attachments/assets/4d99fa08-a7c1-46bd-a885-55fd850b35b0" />
