@@ -1,0 +1,17 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <!-- START Leather Gloves-->   
+    <Text>
+      <GUID>1888999917</GUID>
+      <Text>Guantes de Cuero</Text>
+    </Text>
+    <Text>
+      <GUID>1416000639</GUID>
+      <Text>Guantes de cuero resistentes que ofrecen comodidad y protección durante el trabajo diario.</Text>
+    </Text>
+     <Text>
+      <GUID>1416000640</GUID>
+      <Text>Fake Leather Gloves workshop</Text>
+    </Text>
+  </ModOp>
+</ModOps>
