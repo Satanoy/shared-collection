@@ -1,0 +1,17 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <!-- Clams-->
+     <Text>
+      <GUID>1416000163</GUID>
+      <Text>Almejas</Text>
+     </Text>
+     <Text>
+      <GUID>1416000643</GUID>
+      <Text>Almejas frescas recolectadas en aguas costeras, apreciadas por su delicado sabor.</Text>
+     </Text>
+     <Text>
+      <GUID>1416000642</GUID>
+      <Text>Fake_Clams_Farm</Text>
+     </Text>
+  </ModOp>
+</ModOps>

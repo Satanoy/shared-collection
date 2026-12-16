@@ -1,0 +1,46 @@
+{
+  "Version": "1.0",
+  "ModID": "Shared_clams",
+  "LoadAfterIds": [],
+  "Category": {
+    "English": "Product",
+    "Chinese": "Product",
+    "French": "Product",
+    "German": "Product",
+    "Italian": "Product",
+    "Japanese": "Product",
+    "Korean": "Product",
+    "Polish": "Product",
+    "Russian": "Product",
+    "Spanish": "Product",
+    "Taiwanese": "Product"
+  },
+  "ModName": {
+    "English": "Shared_clams",
+    "Chinese": "Shared_clams",
+    "French": "Shared_clams",
+    "German": "Shared_clams",
+    "Italian": "Shared_clams",
+    "Japanese": "Shared_clams",
+    "Korean": "Shared_clams",
+    "Polish": "Shared_clams",
+    "Russian": "Shared_clams",
+    "Spanish": "Shared_clams",
+    "Taiwanese": "Shared_clams"
+  },
+  "CreatorName": "Vaeloridas, Satanoy",
+  
+  "Description": {
+    "English": "Shared Product clams",
+    "Chinese": "Shared Product clams",
+    "French": "Shared Product clams",
+    "German": "Shared Product clams",
+    "Italian": "Shared Product clams",
+    "Japanese": "Shared Product clams",
+    "Korean": "Shared Product clams",
+    "Polish": "Shared Product clams",
+    "Russian": "Shared Product clams",
+    "Spanish": "Shared Product clams",
+    "Taiwanese": "Shared Product clams"
+  }
+}
