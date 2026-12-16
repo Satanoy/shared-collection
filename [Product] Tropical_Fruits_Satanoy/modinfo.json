@@ -1,0 +1,46 @@
+{
+  "Version": "1.0",
+  "ModID": "Tropical_Fruits",
+  "LoadAfterIds": [],
+  "Category": {
+    "English": "Product",
+    "Chinese": "Product",
+    "French": "Product",
+    "German": "Product",
+    "Italian": "Product",
+    "Japanese": "Product",
+    "Korean": "Product",
+    "Polish": "Product",
+    "Russian": "Product",
+    "Spanish": "Product",
+    "Taiwanese": "Product"
+  },
+  "ModName": {
+    "English": "Tropical_Fruits",
+    "Chinese": "Tropical_Fruits",
+    "French": "Tropical_Fruits",
+    "German": "Tropical_Fruits",
+    "Italian": "Tropical_Fruits",
+    "Japanese": "Tropical_Fruits",
+    "Korean": "Tropical_Fruits",
+    "Polish": "Tropical_Fruits",
+    "Russian": "Tropical_Fruits",
+    "Spanish": "Tropical_Fruits",
+    "Taiwanese": "Tropical_Fruits"
+  },
+  "CreatorName": "Satanoy",
+  
+  "Description": {
+    "English": "Shared Product Tropical Fruits",
+    "Chinese": "Shared Product Tropical Fruits",
+    "French": "Shared Product Tropical Fruits",
+    "German": "Shared Product Tropical Fruits",
+    "Italian": "Shared Product Tropical Fruits",
+    "Japanese": "Shared Product Tropical Fruits",
+    "Korean": "Shared Product Tropical Fruits",
+    "Polish": "Shared Product Tropical Fruits",
+    "Russian": "Shared Product Tropical Fruits",
+    "Spanish": "Shared Product Tropical Fruits",
+    "Taiwanese": "Shared Product Tropical Fruits"
+  }
+}

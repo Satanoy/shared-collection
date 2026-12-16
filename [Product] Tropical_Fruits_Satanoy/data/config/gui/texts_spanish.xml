@@ -1,0 +1,17 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <!-- START Tropical Fruits-->   
+    <Text>
+      <GUID>1888999492</GUID>
+      <Text>Frutas Tropicales</Text>
+    </Text>
+    <Text>
+      <GUID>1888999494</GUID>
+      <Text>Delicias jugosas de múltiples colores, formas y sabores, que crecen bajo el calor vibrante de la selva.</Text>
+    </Text>
+    <Text>
+      <GUID>1889000392</GUID>
+      <Text>Fake tropical fruit Orchard</Text>
+    </Text>
+  </ModOp>
+</ModOps>
