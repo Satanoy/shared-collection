@@ -5,9 +5,15 @@ For public use.
 ## Products
 -Acetyl <img width="20" height="20" alt="Acetyl" src="https://github.com/user-attachments/assets/0bfcc6e2-dde7-48f1-ba68-2bce0e8dbec6" />
 
+-Clams <img width="20" height="20" alt="clams" src="https://github.com/user-attachments/assets/31fa4db4-a744-43cc-912e-8fa19b12f1cf" />
+
+-Cogswheels <img width="20" height="20" alt="cogs" src="https://github.com/user-attachments/assets/c9121ea1-a764-49e7-9963-d3cd4ed27074" />
+
 -Date <img width="20" height="20" alt="icons" src="https://github.com/user-attachments/assets/a6024073-90ae-4f06-9720-c236717cf598" />
 
 -Glycerine <img width="20" height="20" alt="glycerin" src="https://github.com/user-attachments/assets/bb167584-39cc-48f9-a882-6a5348bbbd76" />
+
+-Industrial Work Clothes <img width="20" height="20" alt="icons" src="https://github.com/user-attachments/assets/68c3a102-ee0b-4933-b026-6857a01d2926" />
 
 -Leather Gloves <img width="20" height="20" alt="Leather_Gloves" src="https://github.com/user-attachments/assets/46d187c0-c424-480c-b1d1-dc1b4ce69c68" />
 
@@ -37,9 +43,6 @@ For public use.
 
 -Viscose <img width="20" height="20" alt="viscose" src="https://github.com/user-attachments/assets/153d0f96-a7c6-43dd-8eac-7058fdb2aaf2" />
 
--Cogswheels <img width="20" height="20" alt="cogs" src="https://github.com/user-attachments/assets/c9121ea1-a764-49e7-9963-d3cd4ed27074" />
-
--Industrial Work Clothes <img width="20" height="20" alt="icons" src="https://github.com/user-attachments/assets/68c3a102-ee0b-4933-b026-6857a01d2926" />
 
 
 
