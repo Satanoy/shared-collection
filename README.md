@@ -31,11 +31,13 @@ For public use.
 
 -Tungsten Ore <img width="20" height="20" alt="tungsten" src="https://github.com/user-attachments/assets/e00b2e9a-81e4-43d3-8564-33e384fb783a" />
 
+-Tropical Fruits <img width="20" height="20" alt="tropifruti" src="https://github.com/user-attachments/assets/6ec9ae0c-8136-48d6-a9e6-a2dc987bec7c" />
+
+-Telescopes <img width="20" height="20" alt="telescopes" src="https://github.com/user-attachments/assets/2648a50e-4a0f-4eea-8bf5-9a559eecdaa8" />
+
 -Viscose <img width="20" height="20" alt="viscose" src="https://github.com/user-attachments/assets/153d0f96-a7c6-43dd-8eac-7058fdb2aaf2" />
 
 -Cogswheels <img width="20" height="20" alt="cogs" src="https://github.com/user-attachments/assets/c9121ea1-a764-49e7-9963-d3cd4ed27074" />
-
--Telescopes <img width="20" height="20" alt="telescopes" src="https://github.com/user-attachments/assets/2648a50e-4a0f-4eea-8bf5-9a559eecdaa8" />
 
 -Industrial Work Clothes <img width="20" height="20" alt="icons" src="https://github.com/user-attachments/assets/68c3a102-ee0b-4933-b026-6857a01d2926" />
 
