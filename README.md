@@ -19,6 +19,8 @@ For public use.
 
 -Mango <img width="20" height="20" alt="mango" src="https://github.com/user-attachments/assets/686335ab-a4c0-4b43-9f5c-d00b66124ede" />
 
+-Mother-Of-Pearl <img width="20" height="20" alt="motherofpearl" src="https://github.com/user-attachments/assets/246630a8-e751-4877-8b02-2ec777adb4c2" />
+
 -Olive Soap (icon by jacob) <img width="20" height="20" alt="olive soap" src="https://github.com/user-attachments/assets/4d99fa08-a7c1-46bd-a885-55fd850b35b0" />
 
 -Palm Leafs <img width="20" height="20" alt="palm leafs" src="https://github.com/user-attachments/assets/f99553e2-db3b-46f2-80cb-f859cdbd648a" />
