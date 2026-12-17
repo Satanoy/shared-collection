@@ -1,0 +1,48 @@
+{
+  "Version": "1.0",
+  "ModID": "Shared_Baskets",
+  "ModDependencies": [
+    ],
+
+  "Category": {
+    "English": "Product",
+    "Chinese": "Product",
+    "French": "Product",
+    "German": "Product",
+    "Italian": "Product",
+    "Japanese": "Product",
+    "Korean": "Product",
+    "Polish": "Product",
+    "Russian": "Product",
+    "Spanish": "Product",
+    "Taiwanese": "Product"
+  },
+  "ModName": {
+    "English": "Shared_Baskets",
+    "Chinese": "Shared_Baskets",
+    "French": "Shared_Baskets",
+    "German": "Shared_Baskets",
+    "Italian": "Shared_Baskets",
+    "Japanese": "Shared_Baskets",
+    "Korean": "Shared_Baskets",
+    "Polish": "Shared_Baskets",
+    "Russian": "Shared_Baskets",
+    "Spanish": "Shared_Baskets",
+    "Taiwanese": "Shared_Baskets"
+  },
+  "CreatorName": "Vaeloridas,Satanoy",
+  
+  "Description": {
+    "English": "Shared Product Baskets",
+    "Chinese": "Shared Product Baskets",
+    "French": "Shared Product Baskets",
+    "German": "Shared Product Baskets",
+    "Italian": "Shared Product Baskets",
+    "Japanese": "Shared Product Baskets",
+    "Korean": "Shared Product Baskets",
+    "Polish": "Shared Product Baskets",
+    "Russian": "Shared Product Baskets",
+    "Spanish": "Shared Product Baskets",
+    "Taiwanese": "Shared Product Baskets"
+  }
+}

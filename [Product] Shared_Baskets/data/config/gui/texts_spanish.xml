@@ -1,0 +1,17 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <!-- START Baskets-->
+    <Text>
+      <GUID>1416000646</GUID>
+      <Text>Cestas</Text>
+    </Text>
+    <Text>
+      <GUID>1416000647</GUID>
+      <Text>Cestas hechas con fibras naturales, ideales para almacenar y transportar productos cotidianos.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000648</GUID>
+      <Text>Fake Baskets Factory</Text>
+    </Text>
+  </ModOp>
+</ModOps>
