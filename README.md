@@ -5,6 +5,8 @@ For public use.
 ## Products
 -Acetyl <img width="20" height="20" alt="Acetyl" src="https://github.com/user-attachments/assets/0bfcc6e2-dde7-48f1-ba68-2bce0e8dbec6" />
 
+-Baskets <img width="20" height="20" alt="Baskets" src="https://github.com/user-attachments/assets/3b9a0fa7-ed9e-4525-8be2-a826e52d2b60" />
+
 -Clams <img width="20" height="20" alt="clams" src="https://github.com/user-attachments/assets/31fa4db4-a744-43cc-912e-8fa19b12f1cf" />
 
 -Cogswheels <img width="20" height="20" alt="cogs" src="https://github.com/user-attachments/assets/c9121ea1-a764-49e7-9963-d3cd4ed27074" />
