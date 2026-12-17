@@ -1,0 +1,17 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+  <!-- Mother-Of-Pearl -->
+     <Text>
+      <GUID>1416000164</GUID>
+      <Text>Nácar</Text>
+     </Text>
+     <Text>
+      <GUID>1416000644</GUID>
+      <Text>Material iridiscente extraído de conchas marinas, apreciado por su belleza y brillo natural.</Text>
+     </Text>
+     <Text>
+      <GUID>1416000645</GUID>
+      <Text>mother of pearl cuttery fake</Text>
+     </Text>
+  </ModOp>
+</ModOps>

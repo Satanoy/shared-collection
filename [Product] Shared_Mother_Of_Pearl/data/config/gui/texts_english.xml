@@ -1,0 +1,17 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+  <!-- Mother-Of-Pearl -->
+     <Text>
+      <GUID>1416000164</GUID>
+      <Text>Mother-Of-Pearl</Text>
+     </Text>
+     <Text>
+      <GUID>1416000644</GUID>
+      <Text>Iridescent material harvested from seashells, valued for its natural beauty and lustrous finish.</Text>
+     </Text>
+     <Text>
+      <GUID>1416000645</GUID>
+      <Text>mother of pearl cuttery fake</Text>
+     </Text>
+  </ModOp>
+</ModOps>

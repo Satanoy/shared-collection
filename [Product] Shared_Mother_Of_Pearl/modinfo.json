@@ -1,0 +1,51 @@
+{
+  "Version": "1.0",
+  "ModID": "Mother_Of_Pearl",
+  "ModDependencies": [
+    "Shared_clams"
+    ],
+  "LoadAfterIds": [
+    "Shared_clams"
+  ],
+  "Category": {
+    "English": "Product",
+    "Chinese": "Product",
+    "French": "Product",
+    "German": "Product",
+    "Italian": "Product",
+    "Japanese": "Product",
+    "Korean": "Product",
+    "Polish": "Product",
+    "Russian": "Product",
+    "Spanish": "Product",
+    "Taiwanese": "Product"
+  },
+  "ModName": {
+    "English": "Mother_Of_Pearl",
+    "Chinese": "Mother_Of_Pearl",
+    "French": "Mother_Of_Pearl",
+    "German": "Mother_Of_Pearl",
+    "Italian": "Mother_Of_Pearl",
+    "Japanese": "Mother_Of_Pearl",
+    "Korean": "Mother_Of_Pearl",
+    "Polish": "Mother_Of_Pearl",
+    "Russian": "Mother_Of_Pearl",
+    "Spanish": "Mother_Of_Pearl",
+    "Taiwanese": "Mother_Of_Pearl"
+  },
+  "CreatorName": "Vaeloridas,Satanoy",
+  
+  "Description": {
+    "English": "Shared Product Mother_Of_Pearl",
+    "Chinese": "Shared Product Mother_Of_Pearl",
+    "French": "Shared Product Mother_Of_Pearl",
+    "German": "Shared Product Mother_Of_Pearl",
+    "Italian": "Shared Product Mother_Of_Pearl",
+    "Japanese": "Shared Product Mother_Of_Pearl",
+    "Korean": "Shared Product Mother_Of_Pearl",
+    "Polish": "Shared Product Mother_Of_Pearl",
+    "Russian": "Shared Product Mother_Of_Pearl",
+    "Spanish": "Shared Product Mother_Of_Pearl",
+    "Taiwanese": "Shared Product Mother_Of_Pearl"
+  }
+}
