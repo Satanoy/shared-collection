@@ -1,0 +1,22 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <!-- START Radish -->
+        <!-- START Radish -->
+     <Text>
+      <GUID>1900100097</GUID>
+      <Text>Rzodkiewka</Text>
+    </Text>
+    <Text>
+      <GUID>1900100098</GUID>
+      <Text>Chrupiący i pikantny korzeń, uprawiany ze względu na swój wyjątkowy smak i wartości odżywcze.</Text>
+    </Text>
+    <Text>
+      <GUID>1889000393</GUID>
+      <Text>Fake_Radish_Farm</Text>
+    </Text>
+    <Text>
+      <GUID>1889000394</GUID>
+      <Text>Żyzność Rzodkiewki</Text>
+    </Text>
+  </ModOp>
+</ModOps>

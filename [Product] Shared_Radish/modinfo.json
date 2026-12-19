@@ -1,0 +1,46 @@
+{
+  "Version": "1.01",
+  "ModID": "Shared_Radish",
+  "LoadAfterIds": [],
+  "Category": {
+    "English": "Product",
+    "Chinese": "Product",
+    "French": "Product",
+    "German": "Product",
+    "Italian": "Product",
+    "Japanese": "Product",
+    "Korean": "Product",
+    "Polish": "Product",
+    "Russian": "Product",
+    "Spanish": "Product",
+    "Taiwanese": "Product"
+  },
+  "ModName": {
+    "English": "Shared_Radish",
+    "Chinese": "Shared_Radish",
+    "French": "Shared_Radish",
+    "German": "Shared_Radish",
+    "Italian": "Shared_Radish",
+    "Japanese": "Shared_Radish",
+    "Korean": "Shared_Radish",
+    "Polish": "Shared_Radish",
+    "Russian": "Shared_Radish",
+    "Spanish": "Shared_Radish",
+    "Taiwanese": "Shared_Radish"
+  },
+  "CreatorName": "Fridmhyr, Satanoy",
+  
+  "Description": {
+    "English": "Shared Product Radish",
+    "Chinese": "Shared Product Radish",
+    "French": "Shared Product Radish",
+    "German": "Shared ProductRadish",
+    "Italian": "Shared Product Radish",
+    "Japanese": "Shared Product Radish",
+    "Korean": "Shared Product Radish",
+    "Polish": "Shared Product Radish",
+    "Russian": "Shared Product Radish",
+    "Spanish": "Shared Product Radish",
+    "Taiwanese": "Shared Product Radish"
+  }
+}

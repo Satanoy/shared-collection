@@ -1,0 +1,21 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <!-- START Radish -->
+     <Text>
+      <GUID>1900100097</GUID>
+      <Text>Rettich</Text>
+    </Text>
+    <Text>
+      <GUID>1900100098</GUID>
+      <Text>Eine knackige und scharfe Wurzel, die für ihren einzigartigen Geschmack und den hohen Nährwert angebaut wird.</Text>
+    </Text>
+    <Text>
+      <GUID>1889000393</GUID>
+      <Text>Fake_Radish_Farm</Text>
+    </Text>
+    <Text>
+      <GUID>1889000394</GUID>
+      <Text>Rettichfruchtbarkeit</Text>
+    </Text>
+  </ModOp>
+</ModOps>

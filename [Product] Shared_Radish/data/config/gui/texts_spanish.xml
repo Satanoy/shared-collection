@@ -1,0 +1,21 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+       <!-- START Radish -->
+     <Text>
+      <GUID>1900100097</GUID>
+      <Text>Rábano</Text>
+    </Text>
+    <Text>
+      <GUID>1900100098</GUID>
+      <Text>Una raíz crujiente y picante, cultivada por su sabor distintivo y su valor nutritivo.</Text>
+    </Text>
+    <Text>
+      <GUID>1889000393</GUID>
+      <Text>Fake_Radish_Farm</Text>
+    </Text>
+    <Text>
+      <GUID>1889000394</GUID>
+      <Text>Fertilidad de Rábano</Text>
+    </Text>
+  </ModOp>
+</ModOps>
